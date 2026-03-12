@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harvard 100% Grant - Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">H</div>
+                <div class="logo-text">Harvard <span>Grant</span></div>
+            </a>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="hero" style="min-height: 60vh;">
+        <div class="hero-content">
+            <span class="hero-badge">📞 Contact</span>
+            <h1>Contact Us</h1>
+            <p>Take your first step towards Harvard today</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>Write to Us</h2>
+                <p>Have questions? We are always ready to help</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p>
+                        Our team is ready to help you at every stage of the
+                        Harvard University admission process. Feel free to contact us!
+                    </p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <span>108 Amir Temur Street, Tashkent, Uzbekistan</span>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <span>+998 90 123 45 67</span>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">✉️</div>
+                            <span>info@harvardgrant.uz</span>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">🕐</div>
+                            <span>Monday - Friday: 9:00 - 18:00</span>
+                        </div>
+                    </div>
+
+                    <div class="social-links" style="margin-top: 2rem;">
+                        <a href="#">📘</a>
+                        <a href="#">📸</a>
+                        <a href="#">🐦</a>
+                        <a href="#">💼</a>
+                        <a href="#">📱</a>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <h3>Application Form</h3>
+                    <p>Register for a consultation</p>
+
+                    <form class="contact-form" onsubmit="handleSubmit(event)">
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required placeholder="Your first name">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required placeholder="Your last name">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required placeholder="email@example.com">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="+998 90 123 45 67">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="age">Age *</label>
+                                <input type="number" id="age" name="age" required placeholder="16-25" min="14" max="30">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="grade">Grade/Course *</label>
+                                <select id="grade" name="grade" required>
+                                    <option value="">Select</option>
+                                    <option value="9">Grade 9</option>
+                                    <option value="10">Grade 10</option>
+                                    <option value="11">Grade 11</option>
+                                    <option value="college">College student</option>
+                                    <option value="graduate">Graduate</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="program">Interested Field *</label>
+                            <select id="program" name="program" required>
+                                <option value="">Select</option>
+                                <option value="cs">Computer Science</option>
+                                <option value="business">Business/Economics</option>
+                                <option value="engineering">Engineering</option>
+                                <option value="medicine">Medicine/Pre-Med</option>
+                                <option value="law">Law/Political Science</option>
+                                <option value="arts">Arts/Humanities</option>
+                                <option value="science">Natural Sciences</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message/Questions *</label>
+                            <textarea id="message" name="message" required placeholder="Write about your questions, goals, and plans..."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label>
+                                <input type="checkbox" name="newsletter" style="width: auto;">
+                                I agree to receive news and tips
+                            </label>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            📤 Submit Application
+                        </button>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="benefits">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+                <p>The most commonly asked questions and answers</p>
+            </div>
+
+            <div class="benefits-grid">
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">❓</div>
+                    <h3>What does the grant cover?</h3>
+                    <p>The full grant covers tuition ($55,000/year), housing, food, books, health insurance, and even travel expenses.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">📊</div>
+                    <h3>What is the acceptance rate?</h3>
+                    <p>The general acceptance rate for Harvard is 3–5%. For students prepared through our center, it is around 20–25%.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">💵</div>
+                    <h3>How much does the service cost?</h3>
+                    <p>The initial consultation is free. The full preparation course costs $2000–5000. If admitted, the service fee is deducted from the grant.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">⏰</div>
+                    <h3>When should you start?</h3>
+                    <p>The ideal time is from grades 9–10. However, successful admission is also possible in grade 11. It is never too late!</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">📚</div>
+                    <h3>What classes are offered?</h3>
+                    <p>SAT/ACT preparation, IELTS/TOEFL, essay writing, interview preparation, extracurricular planning, and personal mentoring.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">🌐</div>
+                    <h3>Are there online classes?</h3>
+                    <p>Yes! We work in a hybrid format. We combine in-office personal lessons with online sessions.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Map & Location -->
+    <section class="about">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>Our Location</h2>
+                <p>Conveniently located in the center of Tashkent</p>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-content">
+                    <h3>Let's Meet!</h3>
+
+                    <p>
+                        Our office is located in the center of Tashkent on Amir Temur Street.
+                        It is a 5-minute walk from the metro stations. If you register in advance,
+                        we will provide you with an individual consultation.
+                    </p>
+
+                    <p>
+                        Every Saturday we hold an "Open Doors" event. On this day you can
+                        receive a free consultation, get to know the center, and talk
+                        with current students.
+                    </p>
+
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="number">5</div>
+                            <div class="label">Minutes from metro</div>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="number">100+</div>
+                            <div class="label">Parking spaces</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1569336415962-a4bd9f69cd83?w=800" alt="Office Location">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div id="success-message" style="display: none; position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); background: white; padding: 3rem; border-radius: 20px; box-shadow: 0 20px 60px rgba(0,0,0,0.3); z-index: 2000; text-align: center; max-width: 500px;">
+        <div style="font-size: 4rem; margin-bottom: 1rem;">✅</div>
+        <h3 style="color: var(--harvard-crimson); margin-bottom: 1rem;">Application Received!</h3>
+        <p style="color: #666; margin-bottom: 2rem;">Thank you! Your application has been received. Our team will contact you within 24 hours.</p>
+        <button onclick="closeSuccess()" class="btn btn-primary">Close</button>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+
+            <div class="footer-section">
+                <h4>Harvard Grant</h4>
+                <p>A center preparing students from Uzbekistan for admission to Harvard University with a 100% grant.</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">→ Home</a></li>
+                    <li><a href="about.html">→ About Us</a></li>
+                    <li><a href="gallery.html">→ Gallery</a></li>
+                    <li><a href="contact.html">→ Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Useful Links</h4>
+                <ul>
+                    <li><a href="#">→ Harvard Official Website</a></li>
+                    <li><a href="#">→ Common App</a></li>
+                    <li><a href="#">→ SAT Registration</a></li>
+                    <li><a href="#">→ IELTS Booking</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <ul>
+                    <li>📍 Tashkent, Uzbekistan</li>
+                    <li>📞 +998 90 123 45 67</li>
+                    <li>✉️ info@harvardgrant.uz</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 Harvard Grant. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
